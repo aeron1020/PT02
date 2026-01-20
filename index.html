@@ -4,60 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>PT02 - Certification of Registration</title>
-    <style>
-      body {
-        font-family: Arial, sans-serif;
-        margin: 20px;
-      }
-      .header-title {
-        text-align: center;
-        margin-bottom: 20px;
-      }
-
-      .info-table,
-      .course-table {
-        width: 80%;
-        margin: 0 auto;
-        border-collapse: collapse;
-      }
-      .info-table {
-        background-color: #f2f2f2;
-        padding: 10px;
-      }
-      .info-table td {
-        padding: 8px;
-        text-align: left;
-      }
-      .course-table {
-        margin-top: 30px;
-      }
-      .course-table th,
-      .course-table td {
-        border: 1px solid black;
-        padding: 8px;
-        text-align: left;
-      }
-      .course-table th {
-        background-color: #4caf50;
-        color: white;
-        text-align: center;
-      }
-      .total-row {
-        font-weight: bold;
-      }
-    </style>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <div class="header-title">
       <h2>Certification of Registration</h2>
     </div>
 
-    <table class="info-table">
+    <table class="info-table" width="80%">
       <tr>
-        <td style="width: 15%"><strong>Student Number:</strong></td>
-        <td style="width: 35%">20-021253</td>
-        <td style="width: 15%"><strong>Semester:</strong></td>
-        <td style="width: 35%">First</td>
+        <td><strong>Student Number:</strong></td>
+        <td>20-021253</td>
+        <td><strong>Semester:</strong></td>
+        <td>First</td>
       </tr>
       <tr>
         <td><strong>Name:</strong></td>
@@ -73,7 +32,7 @@
       </tr>
     </table>
 
-    <table class="course-table">
+    <table class="course-table" width="80%">
       <thead>
         <tr>
           <th rowspan="2">Course Code</th>
@@ -96,7 +55,7 @@
           <td>MWF</td>
           <td>AC101 CIT</td>
           <td>Tuition Fee</td>
-          <td>Php 1900.00</td>
+          <td>Php 1,900.00</td>
         </tr>
         <tr>
           <td>PE03</td>
@@ -130,7 +89,7 @@
           <td>3.00</td>
           <td>3:00-5:00/10:00-1:00/7:30-8:30</td>
           <td>MWF/TTH/TH</td>
-          <td>TTB202/TB202/AC204 CIT</td>
+          <td>TB202/TB202/AC204 CIT</td>
           <td>Athletic Fee</td>
           <td>Php 65.00</td>
         </tr>
@@ -153,25 +112,12 @@
           <td>Php 40.00</td>
         </tr>
         <tr class="total-row">
-          <td>Total Units</td>
+          <td>TOTAL UNITS</td>
           <td colspan="4">19.00</td>
-          <td style="text-align: right">Total (Fee):</td>
-          <td>Php 2355.00</td>
+          <td style="text-align: right">TOTAL FEES:</td>
+          <td>Php 2,355.00</td>
         </tr>
       </tbody>
     </table>
-
-    <script>
-      document.addEventListener("contextmenu", (e) => e.preventDefault());
-      document.addEventListener("keydown", function (e) {
-        if (
-          e.key === "F12" ||
-          (e.ctrlKey && e.shiftKey && ["I", "C", "J"].includes(e.key)) ||
-          (e.ctrlKey && e.key === "u")
-        ) {
-          e.preventDefault();
-        }
-      });
-    </script>
   </body>
 </html>
