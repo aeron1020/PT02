@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PT02 - Certification of Registration</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
+      .header-title {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .info-table,
+      .course-table {
+        width: 80%;
+        margin: 0 auto;
+        border-collapse: collapse;
+      }
+      .info-table {
+        background-color: #f2f2f2;
+        padding: 10px;
+      }
+      .info-table td {
+        padding: 8px;
+        text-align: left;
+      }
+      .course-table {
+        margin-top: 30px;
+      }
+      .course-table th,
+      .course-table td {
+        border: 1px solid black;
+        padding: 8px;
+        text-align: left;
+      }
+      .course-table th {
+        background-color: #4caf50;
+        color: white;
+        text-align: center;
+      }
+      .total-row {
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header-title">
+      <h2>Certification of Registration</h2>
+    </div>
+
+    <table class="info-table">
+      <tr>
+        <td style="width: 15%"><strong>Student Number:</strong></td>
+        <td style="width: 35%">20-021253</td>
+        <td style="width: 15%"><strong>Semester:</strong></td>
+        <td style="width: 35%">First</td>
+      </tr>
+      <tr>
+        <td><strong>Name:</strong></td>
+        <td>Christian Jade D. Guillen</td>
+        <td><strong>Academic Year:</strong></td>
+        <td>2024-2025</td>
+      </tr>
+      <tr>
+        <td><strong>Degree:</strong></td>
+        <td>BS in Industrial Technology (Computer Technology)</td>
+        <td><strong>Year/Section:</strong></td>
+        <td>2-A</td>
+      </tr>
+    </table>
+
+    <table class="course-table">
+      <thead>
+        <tr>
+          <th rowspan="2">Course Code</th>
+          <th rowspan="2">Units</th>
+          <th rowspan="2">Time</th>
+          <th rowspan="2">Day</th>
+          <th rowspan="2">Room/College</th>
+          <th colspan="2">Assessment</th>
+        </tr>
+        <tr>
+          <th>Description</th>
+          <th>Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>IT11</td>
+          <td>3.00</td>
+          <td>2:30-4:00</td>
+          <td>MWF</td>
+          <td>AC101 CIT</td>
+          <td>Tuition Fee</td>
+          <td>Php 1900.00</td>
+        </tr>
+        <tr>
+          <td>PE03</td>
+          <td>2.00</td>
+          <td>4:00-5:00</td>
+          <td>TTH</td>
+          <td>AC207 CIT</td>
+          <td>Registration Fee</td>
+          <td>Php 100.00</td>
+        </tr>
+        <tr>
+          <td>SocSc02</td>
+          <td>3.00</td>
+          <td>1:00-4:00</td>
+          <td>S</td>
+          <td>AC203 CIT</td>
+          <td>Library Fee</td>
+          <td>Php 150.00</td>
+        </tr>
+        <tr>
+          <td>CPTR211</td>
+          <td>3.00</td>
+          <td>9:00-11:00/10:00-1:00/7:30-8:30</td>
+          <td>MWF/TTH/TH</td>
+          <td>TB201/TB201/AC204 CIT</td>
+          <td>Medical/Dental Fee</td>
+          <td>Php 50.00</td>
+        </tr>
+        <tr>
+          <td>CPTR221</td>
+          <td>3.00</td>
+          <td>3:00-5:00/10:00-1:00/7:30-8:30</td>
+          <td>MWF/TTH/TH</td>
+          <td>TTB202/TB202/AC204 CIT</td>
+          <td>Athletic Fee</td>
+          <td>Php 65.00</td>
+        </tr>
+        <tr>
+          <td>CPTR250</td>
+          <td>3.00</td>
+          <td>3:00-5:00/9:00-11:00/1:00-2:00</td>
+          <td>MWF/MWF/T</td>
+          <td>FLEXIHUB/FLEXIHUB CIT</td>
+          <td>Cultural Development Fee</td>
+          <td>Php 50.00</td>
+        </tr>
+        <tr>
+          <td>DRAW1_CT</td>
+          <td>3.00</td>
+          <td>9:00-12:00/8:00-9:00</td>
+          <td>S/S</td>
+          <td>TB201/TB201 CIT</td>
+          <td>Guidance Fee</td>
+          <td>Php 40.00</td>
+        </tr>
+        <tr class="total-row">
+          <td>Total Units</td>
+          <td colspan="4">19.00</td>
+          <td style="text-align: right">Total (Fee):</td>
+          <td>Php 2355.00</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <script>
+      document.addEventListener("contextmenu", (e) => e.preventDefault());
+      document.addEventListener("keydown", function (e) {
+        if (
+          e.key === "F12" ||
+          (e.ctrlKey && e.shiftKey && ["I", "C", "J"].includes(e.key)) ||
+          (e.ctrlKey && e.key === "u")
+        ) {
+          e.preventDefault();
+        }
+      });
+    </script>
+  </body>
+</html>
